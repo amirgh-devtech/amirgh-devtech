@@ -124,6 +124,6 @@ Mostly working in **Rust** and **Python**. Some things run in production, some a
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=100&section=footer&animation=twinkling" width="100%" alt="Footer" />
   <p style="font-size: 10px; letter-spacing: 4px; color: #475569; font-weight: bold; margin-top: 10px; font-family: monospace;">
-    AMIRMOHAMMAD GHASEMZADEH | 2026
+    AMIRMOHAMMAD GHASEMZADEH | 2027
   </p>
 </div>
